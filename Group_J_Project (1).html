@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Group J Project</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            background: #f4f6f8;
+            color: #222;
+        }
+
+        .arsenal-logo {\n            display: block;\n            width: 78px;\n            height: 78px;\n            object-fit: contain;\n            margin: 0 auto 10px;\n        }\n\n        .site-header {
+            background: #17365d;
+            color: #fff;
+            padding: 22px 20px 16px;
+            text-align: center;
+        }
+
+        .site-header h1 {
+            color: #fff;
+            margin: 0 0 4px;
+        }
+
+        .site-header p {
+            margin: 0;
+        }
+
+        .top-nav {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            padding: 12px 16px;
+            background: #fff;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.10);
+        }
+
+        .top-nav a {
+            display: inline-block;
+            padding: 9px 18px;
+            border-radius: 6px;
+            color: #17365d;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.2s ease, color 0.2s ease;
+        }
+
+        .top-nav a:hover,
+        .top-nav a:focus {
+            background: #17365d;
+            color: #fff;
+            outline: none;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 28px auto;
+            padding: 28px;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 3px 14px rgba(0, 0, 0, 0.06);
+        }
+
+        h2 {
+            color: #17365d;
+            border-bottom: 2px solid #e5ebf2;
+            padding-bottom: 8px;
+        }
+
+        section {
+            margin-top: 28px;
+            padding-top: 4px;
+            scroll-margin-top: 90px;
+        }
+
+        section p {
+            text-align: justify;
+        }
+
+        li {
+            margin: 6px 0;
+        }
+
+        @media (max-width: 600px) {
+            main {
+                margin: 16px 12px;
+                padding: 20px;
+            }
+
+            .top-nav {
+                gap: 4px;
+                padding: 9px 6px;
+            }
+
+            .top-nav a {
+                padding: 8px 11px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <h1>Group J Project</h1>
+        <p><strong>Department:</strong> Information Technology</p>
+    </header>
+
+    <nav class="top-nav" aria-label="Main navigation">
+        <a href="#about">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#courses">Courses</a>
+    </nav>
+
+    <main>
+        <section id="about">
+            <h2>About Us</h2>
+            <h3>Group Members</h3>
+            <ol>
+                <li>Nnodim Ikenna</li>
+                <li>Taiwo Amir Olayinka</li>
+                <li>Tobit Lawrence</li>
+                <li>Ugwu Kenechukwu Chiamaka</li>
+                <li>Ukachukwu Emmanuel Jacobs</li>
+                <li>Ukenna Munachimso</li>
+                <li>OYEDIRAN MOYOSOLA ELIZABETH</li>
+                <li>Oduwole Favor Ayomide</li>
+                <li>Onadeko Oluwatumininu Pamela</li>
+                <li>Akinsipe-Davies Ayomikun</li>
+            </ol>
+
+            <h3>Arsenal FC</h3>
+            <img class="arsenal-logo"
+                 src="https://upload.wikimedia.org/wikipedia/en/5/53/Arsenal_FC.svg"
+                 alt="Arsenal Football Club crest">
+            <p>
+                As one of the most successful and beloved clubs in England, Arsenal Football Club
+                has always been a magnet for the public. Tradition-wise, their results speak for
+                themselves. In addition to winning plenty of major domestic trophies, Arsenal hold
+                the records for the longest unbeaten streak and the longest run in the top flight
+                of English football.
+            </p>
+        </section>
+
+        <section id="services">
+            <h2>Services &amp; Resources Used</h2>
+            <p>
+                The following resources and tools supported the planning, development and
+                presentation of this project.
+            </p>
+            <ul>
+                <li>Personal computer (PC)</li>
+                <li>Internet connection / Wi-Fi</li>
+                <li>Code editor for writing and editing the HTML file</li>
+                <li>Web browser for viewing and testing the webpage</li>
+                <li>Electricity / power supply</li>
+            </ul>
+        </section>
+
+        <section id="courses">
+            <h2>Courses</h2>
+            <ul>
+                <li>COURSE 101</li>
+                <li>COURSE 107</li>
+                <li>PHY 101</li>
+                <li>PHY 107</li>
+                <li>MATH 101</li>
+                <li>STAT 101</li>
+                <li>BU-GST</li>
+                <li>GEDS</li>
+            </ul>
+        </section>
+
+    </main>
+</body>
+</html>
